@@ -64,3 +64,11 @@ To run `bash` inside Ubuntu 18.04:
     $ dr bash
 
 Use `dr -h` for runtime help.
+
+# Intended use and security
+
+`dr` is an engineering tool for trusted people in trusted environments. The
+`.docker.env` file is sourced as a bash script and must be trusted, as must the
+Docker images it names. Images that are not in the local Docker cache are
+downloaded automatically (lazy pull) when `dr` is run. See [SECURITY.md](SECURITY.md) for the full intended-use
+statement, the SBOM (`dr.spdx.json`) and how to report vulnerabilities.
